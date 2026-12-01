@@ -14,7 +14,7 @@ repos:
       # Run the formatter.
       - id: ruff-format
   - repo: https://github.com/astral-sh/ty-pre-commit
-    rev: 96cf601960471a908938372419287b8f5d3df15b  # frozen: v0.0.109
+    rev: d417594e79e318c91a554e907f6dafdbea7e3268  # frozen: v0.0.112
     hooks:
       - id: ty
   - repo: https://github.com/DavidAnson/markdownlint-cli2
